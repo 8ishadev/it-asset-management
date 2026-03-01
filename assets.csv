@@ -1,0 +1,11 @@
+Asset_ID,Asset_Name,Asset_Type,Serial_Number,Assigned_To,Status
+A001,Dell Latitude 5420,Laptop,DL5420X1234,Rahul Sharma,Assigned
+A002,HP ProDesk 400,Desktop,HP400D5678,Isha Devendra,Assigned
+A003,Cisco Catalyst 2960,Switch,CS2960S9012,Network Team,Assigned
+A004,Dell PowerEdge R740,Server,DR740S3456,Data Center,Assigned
+A005,Lenovo ThinkPad E14,Laptop,LTPE14L7890,Anita Mehta,Assigned
+A006,TP-Link Archer C6,Router,TPAC6R1122,Not Assigned,Available
+A007,HP EliteDesk 800,Desktop,HPE800D3344,Finance Dept,Assigned
+A008,IBM System X3650,Server,IBM3650S5566,Not Assigned,Available
+A009,Cisco ISR 4321,Router,CS4321R7788,IT Support,Assigned
+A010,Acer Aspire TC,Desktop,ACTC99001,Not Assigned,Available
